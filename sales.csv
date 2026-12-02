@@ -1,0 +1,22 @@
+date,product,quantity,unit_price,revenue
+2026-12-01,Sprouts Box,10,30,300
+2026-12-01,Protein Salad,5,60,300
+2026-12-01,Fruit Bowl,8,50,400
+2026-12-01,Peanut Butter Sandwich,4,40,160
+2026-12-02,Sprouts Box,15,30,450
+2026-12-02,Protein Salad,7,60,420
+2026-12-02,Fruit Bowl,6,50,300
+2026-12-02,Peanut Butter Sandwich,10,40,400
+2026-12-03,Sprouts Box,20,30,600
+2026-12-03,Protein Salad,8,60,480
+2026-12-03,Fruit Bowl,12,50,600
+2026-12-03,Peanut Butter Sandwich,5,40,200
+2026-12-04,Sprouts Box,12,30,360
+2026-12-04,Protein Salad,10,60,600
+2026-12-04,Fruit Bowl,9,50,450
+2026-12-04,Peanut Butter Sandwich,8,40,320
+2026-12-05,Sprouts Box,25,30,750
+2026-12-05,Protein Salad,12,60,720
+2026-12-05,Fruit Bowl,15,50,750
+2026-12-05,Peanut Butter Sandwich,10,40,400
+2026-12-02,Protein Salad,33,60,1980
